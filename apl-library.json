@@ -2,7 +2,7 @@
   "name": "defcon",
   "package": "defcon",
   "version": "1.0.0",
-  "title": "مكتبة defcon — مكتبة defcon للغة APL للغة APL",
+  "title": "مكتبة defcon للغة APL",
   "description": "مكتبة defcon للغة APL. كلمات عربية للغة APL تلف حزمة defcon.",
   "entry": "defcon_funcs.py",
   "license": "PSF-2.0",
