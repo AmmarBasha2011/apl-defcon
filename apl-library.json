@@ -1,20 +1,20 @@
 {
-  "name": "defcon",
-  "package": "defcon",
-  "version": "1.0.0",
-  "title": "مكتبة defcon للغة APL",
-  "description": "مكتبة defcon للغة APL. كلمات عربية للغة APL تلف حزمة defcon.",
-  "entry": "defcon_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "defcon"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "defcon"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-defcon"
+ "name": "defcon",
+ "package": "defcon",
+ "version": "1.0.0",
+ "title": "مكتبة defcon للغة APL",
+ "description": "تمثيل بيانات خطوط UFO بأسماء عربية: أقلام التحويل وإضافة النقاط والمكوّنات.",
+ "entry": "defcon_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "defcon"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "defcon"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-defcon"
 }
